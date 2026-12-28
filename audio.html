@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio — Postheat</title>
+  <meta name="description" content="Écoutez et téléchargez les enregistrements de Postheat (WAV).">
+  <meta name="theme-color" content="#120d0b">
+  <meta property="og:title" content="Audio — Postheat">
+  <meta property="og:description" content="Écoutez et téléchargez les enregistrements de Postheat (WAV).">
+  <meta property="og:image" content="assets/images/affiche-comptoir-des-amis.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Post<span>heat</span></a>
+      <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+      <nav aria-label="Menu principal">
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="groupe.html">Le groupe</a></li>
+        <li><a href="videos.html">Vidéos</a></li>
+        <li><a href="audio.html" aria-current="page">Audio</a></li>
+        <li><a href="photos.html">Photos</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h1 class="page-title">Audio</h1>
+        <p class="lead">Écoutez nos morceaux directement dans votre navigateur ou téléchargez-les en qualité WAV.</p>
+        <div class="pistes" data-liste="audio"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-annee></span> Postheat — Rock en Haute-Garonne</span>
+      <span>Réservations &amp; contact : par téléphone ou en message privé</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

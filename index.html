@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Postheat — Groupe de rock</title>
+  <meta name="description" content="Postheat, groupe de rock de Haute-Garonne : derniers concerts, vidéos, audio et photos.">
+  <meta name="theme-color" content="#120d0b">
+  <meta property="og:title" content="Postheat — Groupe de rock">
+  <meta property="og:description" content="Postheat, groupe de rock de Haute-Garonne : derniers concerts, vidéos, audio et photos.">
+  <meta property="og:image" content="assets/images/affiche-comptoir-des-amis.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Post<span>heat</span></a>
+      <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+      <nav aria-label="Menu principal">
+      <ul class="menu" id="menu">
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="groupe.html">Le groupe</a></li>
+        <li><a href="videos.html">Vidéos</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="photos.html">Photos</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="tag">Groupe de rock · Flourens (31)</span>
+        <h1>Postheat</h1>
+        <p>Les grands classiques du rock, joués fort et en live&nbsp;!</p>
+        <a class="btn" href="#concerts">Nos concerts</a>
+        <a class="btn btn-ghost" href="groupe.html">Découvrir le groupe</a>
+      </div>
+    </section>
+
+    <section id="concerts">
+      <div class="wrap">
+        <h2>Nos derniers concerts</h2>
+        <div class="concerts" data-liste="concerts" data-limite="5"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>En écoute et en images</h2>
+        <div class="grid">
+          <a class="media-card" href="videos.html" style="text-decoration:none;color:inherit"><div class="body"><h3>🎬 Vidéos</h3><p class="meta">Nos prestations filmées en live.</p></div></a>
+          <a class="media-card" href="audio.html" style="text-decoration:none;color:inherit"><div class="body"><h3>🎧 Audio</h3><p class="meta">Nos morceaux à écouter et à télécharger (WAV).</p></div></a>
+          <a class="media-card" href="photos.html" style="text-decoration:none;color:inherit"><div class="body"><h3>📸 Photos</h3><p class="meta">Les images de nos concerts.</p></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-annee></span> Postheat — Rock en Haute-Garonne</span>
+      <span>Réservations &amp; contact : par téléphone ou en message privé</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
