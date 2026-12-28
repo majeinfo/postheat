@@ -20,6 +20,7 @@ Tout le contenu (concerts, vidéos, morceaux, photos) se modifie dans **un seul 
    - `assets/videos/` pour les vidéos `.mp4` (ou utilisez YouTube)
    - `assets/images/` pour les affiches
 2. Ajoutez une ligne dans la liste correspondante de `js/data.js` (des exemples en commentaire sont fournis).
+   Pour l'audio, créez aussi une version MP3 légère pour l'écoute (`ffmpeg -i morceau.wav -codec:a libmp3lame -b:a 192k morceau.mp3`) et indiquez-la dans le champ `ecoute` ; le WAV reste proposé au téléchargement.
 
 Les concerts sont triés automatiquement : « À venir » en premier, puis les concerts passés.
 

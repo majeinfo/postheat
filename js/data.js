@@ -36,13 +36,17 @@ const VIDEOS = [
   // { titre: "Répétition", date: "2026-03-10", fichier: "assets/videos/repetition.mp4" }
 ];
 
-/* ---------- AUDIO (fichiers WAV) ----------
+/* ---------- AUDIO ----------
  * Déposer les fichiers dans assets/audio/
+ * fichier : le WAV (proposé au téléchargement)
+ * ecoute  : version MP3 légère, utilisée par le lecteur (facultatif ;
+ *           sans elle, le lecteur lit directement le WAV)
+ *   Pour créer le MP3 : ffmpeg -i morceau.wav -codec:a libmp3lame -b:a 192k morceau.mp3
  */
 const AUDIO = [
-  { titre: "C'est comme ça (reprise Rita Mitsouko)", fichier: "assets/audio/c_est_comme_ça-rita_mitsouko.wav" },
-  { titre: "Just a Girl (reprise No Doubt)", fichier: "assets/audio/just_a_girl-no_doubt.wav" },
-  { titre: "Lambé an dro (reprise Matmatah)", fichier: "assets/audio/lambé_an_dro-matmatah.wav" }
+  { titre: "C'est comme ça (reprise Rita Mitsouko)", fichier: "assets/audio/c_est_comme_ça-rita_mitsouko.wav", ecoute: "assets/audio/c_est_comme_ça-rita_mitsouko.mp3" },
+  { titre: "Just a Girl (reprise No Doubt)", fichier: "assets/audio/just_a_girl-no_doubt.wav", ecoute: "assets/audio/just_a_girl-no_doubt.mp3" },
+  { titre: "Lambé an dro (reprise Matmatah)", fichier: "assets/audio/lambé_an_dro-matmatah.wav", ecoute: "assets/audio/lambé_an_dro-matmatah.mp3" }
   // ,{ titre: "Highway to Hell (reprise AC/DC)", fichier: "assets/audio/highway-to-hell.wav", info: "Live — 25/04/2026" }
 ];
 
