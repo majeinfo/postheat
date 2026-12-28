@@ -29,7 +29,7 @@ Les concerts sont triés automatiquement : « À venir » en premier, puis les c
 
 ## À personnaliser
 - Les musiciens sont listés dans `groupe.html` (section « Les musiciens »).
-- Les coordonnées de contact dans le pied de page.
+- L'email de contact du pied de page est protégé contre les robots : il est écrit à l'envers dans les attributs `data-u` (partie avant @) et `data-d` (domaine) de chaque page, puis reconstitué par `js/main.js`.
 
 ## Mise en ligne (GitHub Pages)
 Dans le dépôt GitHub : **Settings → Pages → Source : Deploy from a branch → `main` / `(root)`**.

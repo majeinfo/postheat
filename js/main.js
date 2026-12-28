@@ -29,6 +29,17 @@
     });
   }
 
+  /* ---------- Adresse email protégée contre les robots ----------
+   * L'adresse n'est jamais écrite en clair dans le HTML : ses deux parties
+   * sont stockées à l'envers (data-u, data-d) et reconstituées ici. */
+  const inverse = s => s.split("").reverse().join("");
+  document.querySelectorAll("a.email[data-u][data-d]").forEach(a => {
+    const adresse = inverse(a.dataset.u) + String.fromCharCode(64) + inverse(a.dataset.d);
+    a.textContent = adresse;
+    a.addEventListener("click", e => { e.preventDefault(); window.location.href = "mai" + "lto:" + adresse; });
+    a.href = "#contact";
+  });
+
   /* ---------- Année du pied de page ---------- */
   document.querySelectorAll("[data-annee]").forEach(el => (el.textContent = new Date().getFullYear()));
 
