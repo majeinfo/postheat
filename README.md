@@ -27,7 +27,7 @@ Les concerts sont triés automatiquement : « À venir » en premier, puis les c
 > Les fichiers WAV étant lourds (~10 Mo par minute), préférez des extraits courts, ou hébergez les vidéos sur YouTube.
 
 ## À personnaliser
-- Les prénoms et instruments des musiciens dans `groupe.html` (section « Les musiciens »).
+- Les musiciens sont listés dans `groupe.html` (section « Les musiciens »).
 - Les coordonnées de contact dans le pied de page.
 
 ## Mise en ligne (GitHub Pages)
