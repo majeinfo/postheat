@@ -132,11 +132,11 @@
   /* ---------- Audio ---------- */
   function renderAudio(el) {
     const liste = typeof AUDIO !== "undefined" ? AUDIO : [];
-    if (!liste.length) { el.innerHTML = vide("Nos enregistrements (WAV) seront bientôt disponibles ici."); return; }
+    if (!liste.length) { el.innerHTML = vide("Nos enregistrements seront bientôt disponibles ici."); return; }
     el.innerHTML = liste.map(a =>
       '<article class="piste"><h3>' + esc(a.titre) + "</h3>" + (a.info ? '<p class="meta" style="margin:0;color:var(--muted)">' + esc(a.info) + "</p>" : "") +
-      '<audio controls preload="none" src="' + esc(a.ecoute || a.fichier) + '"></audio>' +
-      '<div class="actions"><a href="' + esc(a.fichier) + '" download>⬇ Télécharger le fichier WAV</a></div></article>'
+      '<audio controls preload="none" src="' + esc(a.fichier) + '"></audio>' +
+      '<div class="actions"><a href="' + esc(a.fichier) + '" download>⬇ Télécharger le morceau (' + esc((a.fichier.split('.').pop() || '').toUpperCase()) + ')</a></div></article>'
     ).join("");
     // Un seul morceau joué à la fois
     const players = el.querySelectorAll("audio");

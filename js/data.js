@@ -37,17 +37,15 @@ const VIDEOS = [
 ];
 
 /* ---------- AUDIO ----------
- * Déposer les fichiers dans assets/audio/
- * fichier : le WAV (proposé au téléchargement)
- * ecoute  : version MP3 légère, utilisée par le lecteur (facultatif ;
- *           sans elle, le lecteur lit directement le WAV)
- *   Pour créer le MP3 : ffmpeg -i morceau.wav -codec:a libmp3lame -b:a 192k morceau.mp3
+ * Déposer les fichiers MP3 dans assets/audio/ (les WAV ne sont pas publiés : trop lourds)
+ *   Pour créer le MP3 à partir d'un WAV :
+ *   ffmpeg -i morceau.wav -codec:a libmp3lame -b:a 192k morceau.mp3
  */
 const AUDIO = [
-  { titre: "C'est comme ça (reprise Rita Mitsouko)", fichier: "assets/audio/c_est_comme_ça-rita_mitsouko.wav", ecoute: "assets/audio/c_est_comme_ça-rita_mitsouko.mp3" },
-  { titre: "Just a Girl (reprise No Doubt)", fichier: "assets/audio/just_a_girl-no_doubt.wav", ecoute: "assets/audio/just_a_girl-no_doubt.mp3" },
-  { titre: "Lambé an dro (reprise Matmatah)", fichier: "assets/audio/lambé_an_dro-matmatah.wav", ecoute: "assets/audio/lambé_an_dro-matmatah.mp3" }
-  // ,{ titre: "Highway to Hell (reprise AC/DC)", fichier: "assets/audio/highway-to-hell.wav", info: "Live — 25/04/2026" }
+  { titre: "C'est comme ça (reprise Rita Mitsouko)", fichier: "assets/audio/c_est_comme_ça-rita_mitsouko.mp3" },
+  { titre: "Just a Girl (reprise No Doubt)", fichier: "assets/audio/just_a_girl-no_doubt.mp3" },
+  { titre: "Lambé an dro (reprise Matmatah)", fichier: "assets/audio/lambé_an_dro-matmatah.mp3" }
+  // ,{ titre: "Highway to Hell (reprise AC/DC)", fichier: "assets/audio/highway-to-hell.mp3", info: "Live — 25/04/2026" }
 ];
 
 /* ---------- PHOTOS ----------
