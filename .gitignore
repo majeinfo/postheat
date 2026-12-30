@@ -1,2 +1,6 @@
 # Originaux WAV conservés en local uniquement (trop lourds pour le site)
 *.wav
+claude.sh
+# Vidéos originales conservées en local (trop lourdes pour GitHub : publiées sur YouTube)
+assets/videos/*.mp4
+assets/videos/*.mov

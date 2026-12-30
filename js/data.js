@@ -32,8 +32,12 @@ const CONCERTS = [
  *  - un fichier local  : fichier: "assets/videos/mon-clip.mp4"
  */
 const VIDEOS = [
-  // { titre: "Live au Comptoir des Amis", date: "2026-04-25", youtube: "abc123" },
-  // { titre: "Répétition", date: "2026-03-10", fichier: "assets/videos/repetition.mp4" }
+  // Concert du 25/04/2026 au Comptoir des Amis (Flourens) — remplacer IDENTIFIANT par l'identifiant YouTube
+  // puis retirer les « // » en début de ligne :
+  // { titre: "Call Me — live au Comptoir des Amis", date: "2026-04-25", youtube: "IDENTIFIANT" },
+  // { titre: "Lambé an dro (reprise Matmatah) — live au Comptoir des Amis", date: "2026-04-25", youtube: "IDENTIFIANT" },
+  // { titre: "Lonely Boy — live au Comptoir des Amis", date: "2026-04-25", youtube: "IDENTIFIANT" },
+  // { titre: "L'homme pressé (reprise Noir Désir) — live au Comptoir des Amis", date: "2026-04-25", youtube: "IDENTIFIANT" },
 ];
 
 /* ---------- AUDIO ----------
