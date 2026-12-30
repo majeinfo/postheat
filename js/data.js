@@ -33,9 +33,9 @@ const CONCERTS = [
  */
 const VIDEOS = [
   // Concert du 25/04/2026 au Comptoir des Amis (Flourens)
-  { titre: "Call Me — live au Comptoir des Amis", date: "2026-04-25", youtube: "qvC1f7LbTYY" },
+  { titre: "Call Me (reprise Blondie) — live au Comptoir des Amis", date: "2026-04-25", youtube: "qvC1f7LbTYY" },
   { titre: "Lambé an dro (reprise Matmatah) — live au Comptoir des Amis", date: "2026-04-25", youtube: "qWdt1M5TQGM" },
-  { titre: "Lonely Boy — live au Comptoir des Amis", date: "2026-04-25", youtube: "mjisPGHto9A" },
+  { titre: "Lonely Boy (reprise The Black Keys) — live au Comptoir des Amis", date: "2026-04-25", youtube: "mjisPGHto9A" },
   { titre: "L'homme pressé (reprise Noir Désir) — live au Comptoir des Amis", date: "2026-04-25", youtube: "4TD7u7SMheI" }
 ];
 
