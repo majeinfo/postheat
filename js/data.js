@@ -25,10 +25,20 @@ const CONCERTS = [
     videos: true
   },
   {
-    date: "2025-07-14",
+    date: "2026-07-18",
+    heure: "17h",
     lieu: "Festival Drémil-In-Rock",
     ville: "Drémil-Lafage (31)",
-    description: "Concert du 14 juillet au festival Drémil-In-Rock. Au programme notamment : 99 Luftballons (Nena / Goldfinger), Ça, c'est vraiment toi (Téléphone)…",
+    description: "3e édition du festival : rassemblement de voitures et motos anciennes, démonstration de stunt et concerts. Post Heat a ouvert la soirée, suivi de In Rock, Charly Legend of Rock & Roll et Otto, le French Toto Tribute.",
+    affiche: "assets/images/dremil-in-rock-2026.jpg"
+  },
+  {
+    date: "2025-07-13",
+    heure: "17h",
+    lieu: "Festival Drémil-In-Rock",
+    ville: "Drémil-Lafage (31)",
+    description: "2e édition du festival. Post Heat a ouvert la soirée, suivi de Mississippi Kids, Wild Karma et Atomik Blood. Au programme de notre set notamment : 99 Luftballons (Nena / Goldfinger), Ça, c'est vraiment toi (Téléphone)…",
+    affiche: "assets/images/dremil-in-rock-2025.jpg",
     videos: true
   },
   {
@@ -54,9 +64,9 @@ const VIDEOS = [
   { titre: "Lonely Boy (reprise The Black Keys) — live au Comptoir des Amis", date: "2026-04-25", youtube: "mjisPGHto9A" },
   { titre: "L'homme pressé (reprise Noir Désir) — live au Comptoir des Amis", date: "2026-04-25", youtube: "4TD7u7SMheI" },
 
-  // Festival Drémil-In-Rock — 14/07/2025
-  { titre: "99 Luftballons (reprise Nena / Goldfinger) — live au festival Drémil-In-Rock", date: "2025-07-14", youtube: "Cdm8QfwoY1s" },
-  { titre: "Ça, c'est vraiment toi (reprise Téléphone) — live au festival Drémil-In-Rock", date: "2025-07-14", youtube: "dGgMf3pA3Dw" },
+  // Festival Drémil-In-Rock — 13/07/2025
+  { titre: "99 Luftballons (reprise Nena / Goldfinger) — live au festival Drémil-In-Rock", date: "2025-07-13", youtube: "Cdm8QfwoY1s" },
+  { titre: "Ça, c'est vraiment toi (reprise Téléphone) — live au festival Drémil-In-Rock", date: "2025-07-13", youtube: "dGgMf3pA3Dw" },
 
   // Festival Drémil-In-Rock — 14/07/2024
   { titre: "Ici Paris (reprise Noir Désir) — live au festival Drémil-In-Rock", date: "2024-07-14", youtube: "WESUUANVK4E" },
