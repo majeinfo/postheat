@@ -36,7 +36,15 @@ const VIDEOS = [
   { titre: "Call Me (reprise Blondie) — live au Comptoir des Amis", date: "2026-04-25", youtube: "qvC1f7LbTYY" },
   { titre: "Lambé an dro (reprise Matmatah) — live au Comptoir des Amis", date: "2026-04-25", youtube: "qWdt1M5TQGM" },
   { titre: "Lonely Boy (reprise The Black Keys) — live au Comptoir des Amis", date: "2026-04-25", youtube: "mjisPGHto9A" },
-  { titre: "L'homme pressé (reprise Noir Désir) — live au Comptoir des Amis", date: "2026-04-25", youtube: "4TD7u7SMheI" }
+  { titre: "L'homme pressé (reprise Noir Désir) — live au Comptoir des Amis", date: "2026-04-25", youtube: "4TD7u7SMheI" },
+
+  // Festival Drémil-In-Rock — 14/07/2025
+  { titre: "99 Luftballons (reprise Nena / Goldfinger) — live au festival Drémil-In-Rock", date: "2025-07-14", youtube: "Cdm8QfwoY1s" },
+  { titre: "Ça, c'est vraiment toi (reprise Téléphone) — live au festival Drémil-In-Rock", date: "2025-07-14", youtube: "dGgMf3pA3Dw" },
+
+  // Festival Drémil-In-Rock — 14/07/2024
+  { titre: "Ici Paris (reprise Noir Désir) — live au festival Drémil-In-Rock", date: "2024-07-14", youtube: "WESUUANVK4E" },
+  { titre: "Self Esteem (reprise The Offspring) — live au festival Drémil-In-Rock", date: "2024-07-14", youtube: "lfEsQhtVufo" }
 ];
 
 /* ---------- AUDIO ----------
