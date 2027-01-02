@@ -109,7 +109,8 @@
         '</span><span class="annee">' + d.getFullYear() + "</span></div>" +
         "<div><h3>" + esc(c.lieu) + (avenir ? '<span class="badge avenir">À venir</span>' : '<span class="badge passe">Passé</span>') + "</h3>" +
         '<p class="meta">' + esc(c.ville) + " · " + esc(dateLongue(c.date)) + (c.heure ? " · " + esc(c.heure) : "") + "</p>" +
-        (c.description ? "<p>" + esc(c.description) + "</p>" : "") + "</div>" +
+        (c.description ? "<p>" + esc(c.description) + "</p>" : "") +
+        (c.videos ? '<p><a href="videos.html">▶ Voir les vidéos du concert</a></p>' : "") + "</div>" +
         (c.affiche ? '<div class="concert-affiche"><img src="' + esc(c.affiche) + '" alt="Affiche du concert au ' + esc(c.lieu) + '" loading="lazy" data-affiche></div>' : "") +
       "</article>"
     );

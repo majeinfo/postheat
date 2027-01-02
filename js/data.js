@@ -8,8 +8,9 @@
 
 /* ---------- CONCERTS ----------
  * date    : format AAAA-MM-JJ
- * heure   : "21h"
  * affiche : chemin vers l'image (facultatif)
+ * heure   : "21h" (facultative)
+ * videos  : true pour afficher un lien vers la page Vidéos (facultatif)
  * Les concerts sont triés automatiquement : les prochains en haut,
  * puis les derniers concerts passés.
  */
@@ -20,7 +21,22 @@ const CONCERTS = [
     lieu: "Le Comptoir des Amis",
     ville: "Flourens (31)",
     description: "Soirée rock ! Au programme : Nirvana, Téléphone, AC/DC, Rita Mitsouko, Guns N' Roses, U2, No Doubt, Green Day…",
-    affiche: "assets/images/affiche-comptoir-des-amis.jpg"
+    affiche: "assets/images/affiche-comptoir-des-amis.jpg",
+    videos: true
+  },
+  {
+    date: "2025-07-14",
+    lieu: "Festival Drémil-In-Rock",
+    ville: "Drémil-Lafage (31)",
+    description: "Concert du 14 juillet au festival Drémil-In-Rock. Au programme notamment : 99 Luftballons (Nena / Goldfinger), Ça, c'est vraiment toi (Téléphone)…",
+    videos: true
+  },
+  {
+    date: "2024-07-14",
+    lieu: "Festival Drémil-In-Rock",
+    ville: "Drémil-Lafage (31)",
+    description: "Concert du 14 juillet au festival Drémil-In-Rock. Au programme notamment : Ici Paris (Noir Désir), Self Esteem (The Offspring)…",
+    videos: true
   }
   // Exemple pour ajouter un concert :
   // ,{ date: "2027-02-14", heure: "20h30", lieu: "Nom du bar", ville: "Toulouse (31)", description: "…", affiche: "assets/images/mon-affiche.jpg" }
