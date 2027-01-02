@@ -89,6 +89,8 @@ const AUDIO = [
  * Déposer les images dans assets/photos/ (JPEG conseillé, ~1600 px de large)
  */
 const PHOTOS = [
-  { fichier: "assets/images/affiche-comptoir-des-amis.jpg", legende: "Affiche — Le Comptoir des Amis, Flourens, 25/04/2026" }
+  { fichier: "assets/images/dremil-in-rock-2026.jpg", legende: "Affiche — Festival Drémil-In-Rock, Drémil-Lafage, 18/07/2026" },
+  { fichier: "assets/images/affiche-comptoir-des-amis.jpg", legende: "Affiche — Le Comptoir des Amis, Flourens, 25/04/2026" },
+  { fichier: "assets/images/dremil-in-rock-2025.jpg", legende: "Affiche — Festival Drémil-In-Rock, Drémil-Lafage, 13/07/2025" }
   // ,{ fichier: "assets/photos/concert-01.jpg", legende: "Le Comptoir des Amis — 25/04/2026" }
 ];
